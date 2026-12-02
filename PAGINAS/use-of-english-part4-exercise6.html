@@ -260,10 +260,10 @@
   .quiz-panel.checked .quiz-input.is-wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); }
 
   /* Key Word Transformation practice rows */
-  .kwt-original { font-style: italic; color: var(--ink-soft); font-size: 0.82rem; margin-bottom: 8px; }
+  .kwt-original { color: var(--ink); font-size: 0.82rem; margin-bottom: 8px; }
   .kwt-key {
     display: inline-block; font-family: var(--mono); font-weight: 700; font-size: 0.7rem; letter-spacing: 0.4px;
-    background: var(--sage-bg); color: var(--sage-dark); padding: 4px 10px; border-radius: 8px; margin-bottom: 9px;
+    background: var(--sage-bg); color: var(--sage-dark); padding: 4px 10px; border-radius: 8px; margin-left: 6px; vertical-align: 1px;
   }
   .kwt-second { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
   .kwt-second .quiz-input { width: 230px; }
@@ -341,48 +341,42 @@
   <div class="quiz-panel open" id="quiz6" data-answers="isn't as|let me|accused him of|provided that|brought about|far less">
     <div class="quiz-q" data-q="0">
       <div class="quiz-q-label">Question 1</div>
-      <p class="kwt-original">Sarah is a better cook than her sister.</p>
-      <span class="kwt-key">THAN</span>
+      <p class="kwt-original">Sarah is a better cook than her sister. <span class="kwt-key">THAN</span></p>
       <p class="kwt-second">Sarah's sister <input class="quiz-input" type="text" data-q-input="0" placeholder="2&ndash;5 words"> good a cook as Sarah.</p>
       <div class="quiz-explain"><strong>isn&rsquo;t as &check;</strong> Comparative reversal: <em>not as&hellip;as</em>, keeping the same meaning.</div>
     </div>
 
     <div class="quiz-q" data-q="1">
       <div class="quiz-q-label">Question 2</div>
-      <p class="kwt-original">My parents allowed me to stay out late on Fridays.</p>
-      <span class="kwt-key">LET</span>
+      <p class="kwt-original">My parents allowed me to stay out late on Fridays. <span class="kwt-key">LET</span></p>
       <p class="kwt-second">My parents <input class="quiz-input" type="text" data-q-input="1" placeholder="2&ndash;5 words"> stay out late on Fridays.</p>
       <div class="quiz-explain"><strong>let me &check;</strong> Fixed structure: <em>let someone do</em> something.</div>
     </div>
 
     <div class="quiz-q" data-q="2">
       <div class="quiz-q-label">Question 3</div>
-      <p class="kwt-original">"You broke my phone!" she said to him.</p>
-      <span class="kwt-key">ACCUSED</span>
+      <p class="kwt-original">"You broke my phone!" she said to him. <span class="kwt-key">ACCUSED</span></p>
       <p class="kwt-second">She <input class="quiz-input" type="text" data-q-input="2" placeholder="2&ndash;5 words"> breaking her phone.</p>
       <div class="quiz-explain"><strong>accused him of &check;</strong> Fixed structure: <em>accuse someone of</em> + -ing.</div>
     </div>
 
     <div class="quiz-q" data-q="3">
       <div class="quiz-q-label">Question 4</div>
-      <p class="kwt-original">You can borrow my car if you promise to fill up the tank.</p>
-      <span class="kwt-key">PROVIDED</span>
+      <p class="kwt-original">You can borrow my car if you promise to fill up the tank. <span class="kwt-key">PROVIDED</span></p>
       <p class="kwt-second">You can borrow my car <input class="quiz-input" type="text" data-q-input="3" placeholder="2&ndash;5 words"> you promise to fill up the tank.</p>
       <div class="quiz-explain"><strong>provided that &check;</strong> Fixed expression meaning "on condition that".</div>
     </div>
 
     <div class="quiz-q" data-q="4">
       <div class="quiz-q-label">Question 5</div>
-      <p class="kwt-original">The heavy storm caused a lot of damage to the town.</p>
-      <span class="kwt-key">BROUGHT</span>
+      <p class="kwt-original">The heavy storm caused a lot of damage to the town. <span class="kwt-key">BROUGHT</span></p>
       <p class="kwt-second">The heavy storm <input class="quiz-input" type="text" data-q-input="4" placeholder="2&ndash;5 words"> a lot of damage to the town.</p>
       <div class="quiz-explain"><strong>brought about &check;</strong> Phrasal verb: <em>bring about</em> = cause.</div>
     </div>
 
     <div class="quiz-q" data-q="5">
       <div class="quiz-q-label">Question 6</div>
-      <p class="kwt-original">She is not nearly as experienced as her colleague.</p>
-      <span class="kwt-key">FAR</span>
+      <p class="kwt-original">She is not nearly as experienced as her colleague. <span class="kwt-key">FAR</span></p>
       <p class="kwt-second">She is <input class="quiz-input" type="text" data-q-input="5" placeholder="2&ndash;5 words"> experienced than her colleague.</p>
       <div class="quiz-explain"><strong>far less &check;</strong> <em>Far</em> + comparative, intensifying the comparison.</div>
     </div>

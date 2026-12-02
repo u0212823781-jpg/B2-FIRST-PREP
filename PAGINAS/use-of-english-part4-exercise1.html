@@ -260,10 +260,10 @@
   .quiz-panel.checked .quiz-input.is-wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); }
 
   /* Key Word Transformation practice rows */
-  .kwt-original { font-style: italic; color: var(--ink-soft); font-size: 0.82rem; margin-bottom: 8px; }
+  .kwt-original { color: var(--ink); font-size: 0.82rem; margin-bottom: 8px; }
   .kwt-key {
     display: inline-block; font-family: var(--mono); font-weight: 700; font-size: 0.7rem; letter-spacing: 0.4px;
-    background: var(--sage-bg); color: var(--sage-dark); padding: 4px 10px; border-radius: 8px; margin-bottom: 9px;
+    background: var(--sage-bg); color: var(--sage-dark); padding: 4px 10px; border-radius: 8px; margin-left: 6px; vertical-align: 1px;
   }
   .kwt-second { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
   .kwt-second .quiz-input { width: 230px; }
@@ -341,48 +341,42 @@
   <div class="quiz-panel open" id="quiz1" data-answers="was called off|most delicious|told us not to|don't have to|am having my car|rather you didn't tell">
     <div class="quiz-q" data-q="0">
       <div class="quiz-q-label">Question 1</div>
-      <p class="kwt-original">The meeting was cancelled because of bad weather.</p>
-      <span class="kwt-key">OFF</span>
+      <p class="kwt-original">The meeting was cancelled because of bad weather. <span class="kwt-key">OFF</span></p>
       <p class="kwt-second">The meeting <input class="quiz-input" type="text" data-q-input="0" placeholder="2&ndash;5 words"> because of bad weather.</p>
       <div class="quiz-explain"><strong>was called off &check;</strong> <em>Call off</em> means "cancel". We use the passive: <em>was called off</em>.</div>
     </div>
 
     <div class="quiz-q" data-q="1">
       <div class="quiz-q-label">Question 2</div>
-      <p class="kwt-original">I have never eaten such a delicious meal.</p>
-      <span class="kwt-key">MOST</span>
+      <p class="kwt-original">I have never eaten such a delicious meal. <span class="kwt-key">MOST</span></p>
       <p class="kwt-second">This is the <input class="quiz-input" type="text" data-q-input="1" placeholder="2&ndash;5 words"> meal I have ever eaten.</p>
       <div class="quiz-explain"><strong>most delicious &check;</strong> Superlative form: <em>the most</em> + adjective.</div>
     </div>
 
     <div class="quiz-q" data-q="2">
       <div class="quiz-q-label">Question 3</div>
-      <p class="kwt-original">"Don't touch that," the guide told us.</p>
-      <span class="kwt-key">TOLD</span>
+      <p class="kwt-original">"Don't touch that," the guide told us. <span class="kwt-key">TOLD</span></p>
       <p class="kwt-second">The guide <input class="quiz-input" type="text" data-q-input="2" placeholder="2&ndash;5 words"> touch that.</p>
       <div class="quiz-explain"><strong>told us not to &check;</strong> Reported negative imperative: <em>tell someone not to do</em> something.</div>
     </div>
 
     <div class="quiz-q" data-q="3">
       <div class="quiz-q-label">Question 4</div>
-      <p class="kwt-original">It isn't compulsory to wear a uniform at this school.</p>
-      <span class="kwt-key">HAVE</span>
+      <p class="kwt-original">It isn't compulsory to wear a uniform at this school. <span class="kwt-key">HAVE</span></p>
       <p class="kwt-second">Students <input class="quiz-input" type="text" data-q-input="3" placeholder="2&ndash;5 words"> wear a uniform at this school.</p>
       <div class="quiz-explain"><strong>don&rsquo;t have to &check;</strong> Fixed expression for lack of obligation.</div>
     </div>
 
     <div class="quiz-q" data-q="4">
       <div class="quiz-q-label">Question 5</div>
-      <p class="kwt-original">A mechanic is going to repair my car tomorrow.</p>
-      <span class="kwt-key">HAVING</span>
+      <p class="kwt-original">A mechanic is going to repair my car tomorrow. <span class="kwt-key">HAVING</span></p>
       <p class="kwt-second">I <input class="quiz-input" type="text" data-q-input="4" placeholder="2&ndash;5 words"> repaired tomorrow.</p>
       <div class="quiz-explain"><strong>am having my car &check;</strong> Causative <em>have</em>: <em>have something done</em>.</div>
     </div>
 
     <div class="quiz-q" data-q="5">
       <div class="quiz-q-label">Question 6</div>
-      <p class="kwt-original">I'd prefer you not to tell anyone about this.</p>
-      <span class="kwt-key">RATHER</span>
+      <p class="kwt-original">I'd prefer you not to tell anyone about this. <span class="kwt-key">RATHER</span></p>
       <p class="kwt-second">I'd <input class="quiz-input" type="text" data-q-input="5" placeholder="2&ndash;5 words"> anyone about this.</p>
       <div class="quiz-explain"><strong>rather you didn&rsquo;t tell &check;</strong> Fixed structure: <em>would rather + subject + past simple</em>, for a preference about someone else&rsquo;s action.</div>
     </div>

@@ -260,10 +260,10 @@
   .quiz-panel.checked .quiz-input.is-wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); }
 
   /* Key Word Transformation practice rows */
-  .kwt-original { font-style: italic; color: var(--ink-soft); font-size: 0.82rem; margin-bottom: 8px; }
+  .kwt-original { color: var(--ink); font-size: 0.82rem; margin-bottom: 8px; }
   .kwt-key {
     display: inline-block; font-family: var(--mono); font-weight: 700; font-size: 0.7rem; letter-spacing: 0.4px;
-    background: var(--sage-bg); color: var(--sage-dark); padding: 4px 10px; border-radius: 8px; margin-bottom: 9px;
+    background: var(--sage-bg); color: var(--sage-dark); padding: 4px 10px; border-radius: 8px; margin-left: 6px; vertical-align: 1px;
   }
   .kwt-second { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
   .kwt-second .quiz-input { width: 230px; }
@@ -341,48 +341,42 @@
   <div class="quiz-panel open" id="quiz4" data-answers="advised me to|denied taking|cool enough|used to live|moment I saw|to blame for">
     <div class="quiz-q" data-q="0">
       <div class="quiz-q-label">Question 1</div>
-      <p class="kwt-original">The doctor said, "You should rest for a few days."</p>
-      <span class="kwt-key">ADVISED</span>
+      <p class="kwt-original">The doctor said, "You should rest for a few days." <span class="kwt-key">ADVISED</span></p>
       <p class="kwt-second">The doctor <input class="quiz-input" type="text" data-q-input="0" placeholder="2&ndash;5 words"> rest for a few days.</p>
       <div class="quiz-explain"><strong>advised me to &check;</strong> Fixed structure: <em>advise someone to do</em> something.</div>
     </div>
 
     <div class="quiz-q" data-q="1">
       <div class="quiz-q-label">Question 2</div>
-      <p class="kwt-original">"I didn't take the money," said Paul.</p>
-      <span class="kwt-key">DENIED</span>
+      <p class="kwt-original">"I didn't take the money," said Paul. <span class="kwt-key">DENIED</span></p>
       <p class="kwt-second">Paul <input class="quiz-input" type="text" data-q-input="1" placeholder="2&ndash;5 words"> the money.</p>
       <div class="quiz-explain"><strong>denied taking &check;</strong> Fixed structure: <em>deny</em> + -ing, for reporting a denial.</div>
     </div>
 
     <div class="quiz-q" data-q="2">
       <div class="quiz-q-label">Question 3</div>
-      <p class="kwt-original">The coffee was too hot to drink.</p>
-      <span class="kwt-key">ENOUGH</span>
+      <p class="kwt-original">The coffee was too hot to drink. <span class="kwt-key">ENOUGH</span></p>
       <p class="kwt-second">The coffee wasn't <input class="quiz-input" type="text" data-q-input="2" placeholder="2&ndash;5 words"> to drink.</p>
       <div class="quiz-explain"><strong>cool enough &check;</strong> <em>Too hot to drink</em> = <em>not cool enough to drink</em>: opposite adjective + <em>enough</em>.</div>
     </div>
 
     <div class="quiz-q" data-q="3">
       <div class="quiz-q-label">Question 4</div>
-      <p class="kwt-original">David doesn't live in London now, but he lived there for ten years.</p>
-      <span class="kwt-key">USED</span>
+      <p class="kwt-original">David doesn't live in London now, but he lived there for ten years. <span class="kwt-key">USED</span></p>
       <p class="kwt-second">David <input class="quiz-input" type="text" data-q-input="3" placeholder="2&ndash;5 words"> in London, but he doesn't anymore.</p>
       <div class="quiz-explain"><strong>used to live &check;</strong> <em>Used to</em> + infinitive describes a past habit or state that is no longer true.</div>
     </div>
 
     <div class="quiz-q" data-q="4">
       <div class="quiz-q-label">Question 5</div>
-      <p class="kwt-original">As soon as I saw her face, I knew something was wrong.</p>
-      <span class="kwt-key">MOMENT</span>
+      <p class="kwt-original">As soon as I saw her face, I knew something was wrong. <span class="kwt-key">MOMENT</span></p>
       <p class="kwt-second">The <input class="quiz-input" type="text" data-q-input="4" placeholder="2&ndash;5 words"> her face, I knew something was wrong.</p>
       <div class="quiz-explain"><strong>moment I saw &check;</strong> Fixed expression: <em>the moment</em> + clause = <em>as soon as</em>.</div>
     </div>
 
     <div class="quiz-q" data-q="5">
       <div class="quiz-q-label">Question 6</div>
-      <p class="kwt-original">Nobody was responsible for the accident.</p>
-      <span class="kwt-key">BLAME</span>
+      <p class="kwt-original">Nobody was responsible for the accident. <span class="kwt-key">BLAME</span></p>
       <p class="kwt-second">Nobody was <input class="quiz-input" type="text" data-q-input="5" placeholder="2&ndash;5 words"> the accident.</p>
       <div class="quiz-explain"><strong>to blame for &check;</strong> Fixed expression: <em>be to blame for</em>.</div>
     </div>

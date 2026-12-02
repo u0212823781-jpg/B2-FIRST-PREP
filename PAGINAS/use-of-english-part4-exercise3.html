@@ -260,10 +260,10 @@
   .quiz-panel.checked .quiz-input.is-wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); }
 
   /* Key Word Transformation practice rows */
-  .kwt-original { font-style: italic; color: var(--ink-soft); font-size: 0.82rem; margin-bottom: 8px; }
+  .kwt-original { color: var(--ink); font-size: 0.82rem; margin-bottom: 8px; }
   .kwt-key {
     display: inline-block; font-family: var(--mono); font-weight: 700; font-size: 0.7rem; letter-spacing: 0.4px;
-    background: var(--sage-bg); color: var(--sage-dark); padding: 4px 10px; border-radius: 8px; margin-bottom: 9px;
+    background: var(--sage-bg); color: var(--sage-dark); padding: 4px 10px; border-radius: 8px; margin-left: 6px; vertical-align: 1px;
   }
   .kwt-second { font-size: 0.9rem; color: var(--ink); line-height: 1.7; }
   .kwt-second .quiz-input { width: 230px; }
@@ -341,48 +341,42 @@
   <div class="quiz-panel open" id="quiz3" data-answers="time you went|looking forward|Unless you study|rather stay at home|until you finish|managed to">
     <div class="quiz-q" data-q="0">
       <div class="quiz-q-label">Question 1</div>
-      <p class="kwt-original">You should go to bed now; it's very late.</p>
-      <span class="kwt-key">TIME</span>
+      <p class="kwt-original">You should go to bed now; it's very late. <span class="kwt-key">TIME</span></p>
       <p class="kwt-second">It's <input class="quiz-input" type="text" data-q-input="0" placeholder="2&ndash;5 words"> to bed.</p>
       <div class="quiz-explain"><strong>time you went &check;</strong> Fixed structure: <em>it&rsquo;s time</em> + subject + past simple, for something that should happen now.</div>
     </div>
 
     <div class="quiz-q" data-q="1">
       <div class="quiz-q-label">Question 2</div>
-      <p class="kwt-original">I can't wait to go on holiday next month.</p>
-      <span class="kwt-key">LOOKING</span>
+      <p class="kwt-original">I can't wait to go on holiday next month. <span class="kwt-key">LOOKING</span></p>
       <p class="kwt-second">I'm really <input class="quiz-input" type="text" data-q-input="1" placeholder="2&ndash;5 words"> to going on holiday next month.</p>
       <div class="quiz-explain"><strong>looking forward &check;</strong> Fixed expression: <em>look forward to</em> + -ing.</div>
     </div>
 
     <div class="quiz-q" data-q="2">
       <div class="quiz-q-label">Question 3</div>
-      <p class="kwt-original">If you don't study hard, you won't pass the exam.</p>
-      <span class="kwt-key">UNLESS</span>
+      <p class="kwt-original">If you don't study hard, you won't pass the exam. <span class="kwt-key">UNLESS</span></p>
       <p class="kwt-second"><input class="quiz-input" type="text" data-q-input="2" placeholder="2&ndash;5 words"> hard, you won't pass the exam.</p>
       <div class="quiz-explain"><strong>Unless you study &check;</strong> <em>Unless</em> introduces a negative condition, replacing <em>if&hellip;don&rsquo;t</em>.</div>
     </div>
 
     <div class="quiz-q" data-q="3">
       <div class="quiz-q-label">Question 4</div>
-      <p class="kwt-original">I'd prefer to stay at home tonight instead of going out.</p>
-      <span class="kwt-key">RATHER</span>
+      <p class="kwt-original">I'd prefer to stay at home tonight instead of going out. <span class="kwt-key">RATHER</span></p>
       <p class="kwt-second">I'd <input class="quiz-input" type="text" data-q-input="3" placeholder="2&ndash;5 words"> than go out tonight.</p>
       <div class="quiz-explain"><strong>rather stay at home &check;</strong> <em>Would rather</em> + base form, for the speaker&rsquo;s own preference.</div>
     </div>
 
     <div class="quiz-q" data-q="4">
       <div class="quiz-q-label">Question 5</div>
-      <p class="kwt-original">You can't leave the table before you finish your vegetables.</p>
-      <span class="kwt-key">UNTIL</span>
+      <p class="kwt-original">You can't leave the table before you finish your vegetables. <span class="kwt-key">UNTIL</span></p>
       <p class="kwt-second">You can't leave the table <input class="quiz-input" type="text" data-q-input="4" placeholder="2&ndash;5 words"> your vegetables.</p>
       <div class="quiz-explain"><strong>until you finish &check;</strong> <em>Until</em> + present simple, for a future time clause.</div>
     </div>
 
     <div class="quiz-q" data-q="5">
       <div class="quiz-q-label">Question 6</div>
-      <p class="kwt-original">Although the traffic was terrible, we arrived on time.</p>
-      <span class="kwt-key">MANAGED</span>
+      <p class="kwt-original">Although the traffic was terrible, we arrived on time. <span class="kwt-key">MANAGED</span></p>
       <p class="kwt-second">Despite the terrible traffic, we <input class="quiz-input" type="text" data-q-input="5" placeholder="2&ndash;5 words"> arrive on time.</p>
       <div class="quiz-explain"><strong>managed to &check;</strong> Fixed expression: <em>manage to</em> = succeed in doing something.</div>
     </div>
