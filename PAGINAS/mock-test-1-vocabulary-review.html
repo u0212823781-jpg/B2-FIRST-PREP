@@ -182,6 +182,69 @@
   .quiz-panel.checked .quiz-check-btn { display:inline-block !important; }
   .quiz-score { font-size: 1rem; }
   @media (max-width: 760px) { .m-grid { grid-template-columns: 1fr; } .quiz-explain-list { columns: 1; } .kwt-second .quiz-input, .gap-sentence .quiz-input { width: 100% !important; margin: 6px 0; } }
+  /* Writing: the essay */
+  .part-band { scroll-margin-top: 90px; }
+  .jump a.slate { color:var(--slate-dark); border-color:var(--slate); background:var(--slate-bg); }
+  .part-band.slate span { background:var(--slate-dark); color:#fff; }
+  .sec.slate .sec-title .bar { background: var(--slate-dark); }
+  .quiz-panel.slate, .essay-panel { border-top-color: var(--slate-dark); }
+  .slate .quiz-explain-list { background: var(--slate-bg); }
+  .quiz-explain-list.one-col { columns: 1; }
+  .stem.slate { background: var(--slate-bg); color: var(--slate-dark); font-size: 0.8rem; }
+  .arrow { color: var(--ink-soft); margin: 0 4px; }
+  .essay-panel, .es-remind { max-width: var(--maxw); margin: 16px auto 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 26px; }
+  .essay-panel { border-top: 4px solid var(--slate-dark); }
+  .es-num { display:inline-flex; align-items:center; justify-content:center; flex:none; width:26px; height:26px; border-radius:50%; background:var(--slate-dark); color:#fff; font-family:var(--mono); font-size:0.8rem; font-weight:700; }
+  .es-strip { display:grid; grid-template-columns: repeat(5, 1fr); gap:10px; }
+  .es-step { background:var(--slate-bg); border-radius:10px; padding:12px; display:flex; flex-direction:column; gap:6px; font-size:0.84rem; line-height:1.4; }
+  .es-step b { font-size:0.94rem; }
+  .es-step.own { background:var(--mustard-bg); }
+  .es-step.own .es-num { background:var(--mustard-dark); }
+  .es-do { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; font-size:0.9rem; line-height:1.6; }
+  .es-do div { border-radius:10px; padding:10px 14px; }
+  .es-do b { display:block; }
+  .es-do .yes { background:var(--good-bg); } .es-do .yes b { color:var(--good); }
+  .es-do .no { background:var(--bad-bg); } .es-do .no b { color:var(--bad); }
+  .es-links { margin:14px 0 0; font-size:0.88rem; }
+  .es-links a { font-weight:700; text-decoration:underline; }
+  .es-task { background:var(--slate-bg); border-radius:10px; padding:14px 18px; margin:0 0 18px; }
+  .es-task ol { list-style:decimal; padding-left:22px; font-size:0.94rem; line-height:1.7; }
+  .es-q { font-family:var(--display); font-size:1.1rem; font-weight:600; margin:4px 0 10px; }
+  .es-lab { font-size:0.8rem; font-weight:700; color:var(--slate-dark); }
+  .es-para { display:flex; gap:16px; align-items:flex-start; padding:14px 0; border-top:1px solid var(--line); }
+  .es-para:first-child { border-top:none; padding-top:0; }
+  .es-para p { margin:0; font-size:0.94rem; line-height:1.65; }
+  .es-para .quiz-select { flex:none; width:96px; }
+  .es-box { padding:16px 0; border-top:1px solid var(--line); }
+  .es-box label { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .es-name { font-weight:700; font-size:1rem; }
+  .es-count { margin-left:auto; font-size:0.84rem; color:var(--ink-soft); }
+  .es-count b { color:var(--ink); } .es-count i { font-style:normal; }
+  .es-tip { margin:8px 0 4px; font-size:0.9rem; }
+  .es-start { margin:0 0 8px; font-size:0.88rem; font-weight:600; color:var(--slate-dark); }
+  .es-box textarea { width:100%; resize:vertical; font-family:var(--body); font-size:1rem; line-height:1.6; padding:12px 14px; border:1.5px solid var(--line); border-radius:10px; background:var(--paper); color:var(--ink); }
+  .es-box textarea:focus { outline:none; border-color:var(--slate-dark); }
+  .es-box textarea.is-empty { border-color:var(--amber); background:var(--mustard-bg); }
+  .es-total { text-align:center; font-size:1rem; font-weight:600; padding:12px; border-radius:10px; background:var(--mustard-bg); color:var(--mustard-dark); }
+  .es-total b { font-size:1.4rem; } .es-total span { margin-left:8px; font-weight:500; }
+  .es-total.good { background:var(--good-bg); color:var(--good); }
+  .es-selfcheck { margin-top:18px; }
+  .es-selfcheck label { display:flex; gap:10px; align-items:center; font-size:0.94rem; padding:7px 0; cursor:pointer; }
+  .es-selfcheck input { width:20px; height:20px; flex:none; accent-color:var(--good); }
+  .es-result p { margin:10px 0 0; font-size:0.92rem; font-weight:600; line-height:1.5; padding:10px 14px; border-radius:10px; background:var(--mustard-bg); color:var(--mustard-dark); }
+  .es-result p.good { background:var(--good-bg); color:var(--good); }
+  .essay-panel .quiz-footer { justify-content:flex-start; }
+  .es-btn { font-size:0.86rem; font-weight:700; color:var(--slate-dark); background:#fff; padding:11px 20px; border:1.5px solid var(--slate); border-radius:22px; cursor:pointer; }
+  .es-btn.main { background:var(--slate-dark); border-color:var(--slate-dark); color:#fff; }
+  .es-btn:hover { border-color:var(--ink); }
+  .es-note { font-size:0.88rem; margin:14px 0 0; }
+  .es-model { margin-top:18px; background:var(--slate-bg); border-radius:10px; padding:16px 20px; }
+  .es-model p { font-size:0.95rem; line-height:1.7; margin:12px 0 0; }
+  .es-model p span { display:block; font-size:0.8rem; font-weight:700; color:var(--slate-dark); }
+  .slate .quiz-check-btn { background:var(--slate-dark); }
+  .slate .quiz-check-btn:hover { background:var(--ink); }
+  .slate .quiz-show-btn { color:var(--slate-dark); background:var(--slate-bg); border-color:var(--slate); }
+  @media (max-width: 760px) { .es-strip, .es-do { grid-template-columns:1fr; } .es-para { flex-direction:column; gap:8px; } .es-count { margin-left:0; width:100%; } }
 </style>
 </head>
 <body>
@@ -254,8 +317,8 @@
   <a class="ex-back" href="../index.html">&larr; Back to Exam Essentials</a>
   <div class="ex-kicker">Mock Test 1 &middot; Vocabulary Review</div>
   <h1 class="ex-title">Mock Test 1 &mdash; Vocabulary Review</h1>
-  <p class="ex-subtitle">Review the key words and phrases from Mock Test 1. Complete every question in an exercise, then press <strong>Check my answers</strong>. You will see which answers are right or wrong and you can try again. When you have finished, open <strong>Show answers &amp; explanations</strong> to understand why.</p>
-  <div class="jump"><a class="green" href="#uoe">Use of English &middot; 1&ndash;4</a><a class="lilac" href="#reading">Reading &middot; 5&ndash;7</a><a class="amber" href="#listening">Listening &middot; 8&ndash;10</a></div>
+  <p class="ex-subtitle">Review the key words and phrases from Mock Test 1, and practise the essay. Complete every question in an exercise, then press <strong>Check my answers</strong>. You will see which answers are right or wrong and you can try again. When you have finished, open <strong>Show answers &amp; explanations</strong> to understand why.</p>
+  <div class="jump"><a class="green" href="#uoe">Use of English &middot; 1&ndash;4</a><a class="lilac" href="#reading">Reading &middot; 5&ndash;7</a><a class="amber" href="#listening">Listening &middot; 8&ndash;10</a><a class="slate" href="#writing">Writing: the essay &middot; 11&ndash;15</a></div>
 </div>
 
 <div class="part-band green" id="uoe"><span>Use of English vocabulary</span></div>
@@ -465,6 +528,121 @@
   </div>
 </section>
 
+<div class="part-band slate" id="writing"><span>Writing: the essay</span></div>
+<section class="sec slate">
+  <div class="sec-title"><span class="bar"></span><h2>Quick reminder</h2><span class="sub">Writing &middot; Part 1 &middot; 140&ndash;190 words</span></div>
+  <div class="es-remind">
+    <div class="es-strip"><div class="es-step"><span class="es-num">1</span><b>Introduction</b><span>The topic in your own words. Both sides.</span></div><div class="es-step"><span class="es-num">2</span><b>Note 1</b><span>Idea + reason or example</span></div><div class="es-step"><span class="es-num">3</span><b>Note 2</b><span>Idea + reason or example</span></div><div class="es-step own"><span class="es-num">4</span><b>Your own idea</b><span>Idea + reason or example</span></div><div class="es-step"><span class="es-num">5</span><b>Conclusion</b><span>Your opinion + a short reason</span></div></div>
+    <div class="es-do"><div class="yes"><b>&check; Write</b> do not &middot; it is &middot; many &middot; children &middot; I would argue that</div><div class="no"><b>&#10007; Don&#x27;t write</b> don&#x27;t &middot; it&#x27;s &middot; loads of &middot; kids &middot; I reckon</div></div>
+    <p class="es-links">Need more help? Go to <a href="writing-part1-essay.html">The Essay</a> or <a href="writing-part1-formal-language.html">Formal Language</a>.</p>
+  </div>
+</section>
+<section class="sec slate">
+  <div class="sec-title"><span class="bar"></span><h2>11. Choose the formal words</h2><span class="sub">Formal language</span></div>
+  <div class="quiz-panel open slate" id="q11">
+    <p class="quiz-instr">Three options, one meaning. Choose the one that is right for an essay.</p>
+    <div class="gap-list"><p class="gap-sentence"><b>1.</b> <select class="quiz-input quiz-select" data-a="Many"><option value="">choose</option><option value="Loads of">Loads of</option><option value="Many">Many</option><option value="Tons of">Tons of</option></select> young people feel nervous before an exam.</p><p class="gap-sentence"><b>2.</b> Parents want their <select class="quiz-input quiz-select" data-a="children"><option value="">choose</option><option value="kids">kids</option><option value="little ones">little ones</option><option value="children">children</option></select> to eat healthy food.</p><p class="gap-sentence"><b>3.</b> Doing exercise has a <select class="quiz-input quiz-select" data-a="significant"><option value="">choose</option><option value="significant">significant</option><option value="massive">massive</option><option value="super good">super good</option></select> effect on our health.</p><p class="gap-sentence"><b>4.</b> Students can <select class="quiz-input quiz-select" data-a="gain"><option value="">choose</option><option value="pick up">pick up</option><option value="gain">gain</option><option value="grab">grab</option></select> useful skills from a part-time job.</p><p class="gap-sentence"><b>5.</b> Pollution is a <select class="quiz-input quiz-select" data-a="particularly"><option value="">choose</option><option value="really">really</option><option value="pretty">pretty</option><option value="particularly">particularly</option></select> serious problem in big cities.</p><p class="gap-sentence"><b>6.</b> The government should <select class="quiz-input quiz-select" data-a="examine"><option value="">choose</option><option value="examine">examine</option><option value="check out">check out</option><option value="have a look at">have a look at</option></select> the causes of this problem.</p><p class="gap-sentence"><b>7.</b> <select class="quiz-input quiz-select" data-a="It is clear"><option value="">choose</option><option value="You can see">You can see</option><option value="It is clear">It is clear</option><option value="Everybody knows">Everybody knows</option></select> that fast food is bad for our health.</p><p class="gap-sentence"><b>8.</b> <select class="quiz-input quiz-select" data-a="I would argue that"><option value="">choose</option><option value="I reckon">I reckon</option><option value="If you ask me,">If you ask me,</option><option value="I would argue that">I would argue that</option></select> schools should offer more sport.</p></div>
+<ol class="quiz-explain-list"><li><span class="ex-n">1</span><span><strong>Many &check;</strong> <u>Loads of</u> and <u>tons of</u> are for talking to friends. In an essay, write <u>many</u>.</span></li><li><span class="ex-n">2</span><span><strong>children &check;</strong> <u>Kids</u> is informal. Write <u>children</u> or <u>young people</u>.</span></li><li><span class="ex-n">3</span><span><strong>significant &check;</strong> <u>Significant</u> = big and important. It is a very useful word for essays.</span></li><li><span class="ex-n">4</span><span><strong>gain &check;</strong> <u>Gain skills</u> = get skills. One formal verb is better than a phrasal verb.</span></li><li><span class="ex-n">5</span><span><strong>particularly &check;</strong> <u>Particularly</u> = more than usual. <u>Really</u> and <u>pretty</u> sound like speaking.</span></li><li><span class="ex-n">6</span><span><strong>examine &check;</strong> <u>Examine</u> = study something carefully.</span></li><li><span class="ex-n">7</span><span><strong>It is clear &check;</strong> Don&#x27;t talk to the reader with <u>you</u>, and don&#x27;t say <u>everybody</u>: it is too general.</span></li><li><span class="ex-n">8</span><span><strong>I would argue that &check;</strong> <u>I would argue that</u> gives your opinion in a formal way.</span></li></ol>
+    <p class="quiz-msg" role="status"></p>
+    <div class="quiz-footer">
+      <button class="quiz-check-btn" type="button">Check my answers</button>
+      <span class="quiz-score"></span>
+      <button class="quiz-show-btn" type="button">Show answers &amp; explanations</button>
+      <button class="quiz-retry-btn" type="button">Start again</button>
+    </div>
+  </div>
+</section>
+<section class="sec slate">
+  <div class="sec-title"><span class="bar"></span><h2>12. Make it formal</h2><span class="sub">Formal language</span></div>
+  <div class="quiz-panel open slate" id="q12">
+    <p class="quiz-instr">Write the underlined words in formal English. In 1&ndash;5, write the full form. In 6&ndash;8, write one word; the first letter is given.</p>
+    <div class="gap-list"><p class="gap-sentence"><b>1.</b> <u>It&#x27;s</u> often said that money brings happiness. <span class="arrow">&rarr;</span> <input class="quiz-input" type="text" autocomplete="off" spellcheck="false" data-a="it is" style="width:150px"></p><p class="gap-sentence"><b>2.</b> Many teenagers <u>don&#x27;t</u> sleep enough. <span class="arrow">&rarr;</span> <input class="quiz-input" type="text" autocomplete="off" spellcheck="false" data-a="do not" style="width:150px"></p><p class="gap-sentence"><b>3.</b> Children <u>can&#x27;t</u> concentrate when they are tired. <span class="arrow">&rarr;</span> <input class="quiz-input" type="text" autocomplete="off" spellcheck="false" data-a="cannot" style="width:150px"></p><p class="gap-sentence"><b>4.</b> This problem <u>won&#x27;t</u> disappear quickly. <span class="arrow">&rarr;</span> <input class="quiz-input" type="text" autocomplete="off" spellcheck="false" data-a="will not" style="width:150px"></p><p class="gap-sentence"><b>5.</b> People <u>shouldn&#x27;t</u> use their phones during dinner. <span class="arrow">&rarr;</span> <input class="quiz-input" type="text" autocomplete="off" spellcheck="false" data-a="should not" style="width:150px"></p><p class="gap-sentence"><b>6.</b> Scientists have <u>found out</u> that sleep improves memory. <span class="arrow">&rarr;</span> <span class="stem slate">d…</span> <input class="quiz-input" type="text" autocomplete="off" spellcheck="false" data-a="discovered" style="width:150px"></p><p class="gap-sentence"><b>7.</b> Supermarkets should <u>get rid of</u> plastic bags. <span class="arrow">&rarr;</span> <span class="stem slate">e…</span> <input class="quiz-input" type="text" autocomplete="off" spellcheck="false" data-a="eliminate" style="width:150px"></p><p class="gap-sentence"><b>8.</b> People who live in cities have to <u>put up with</u> a lot of noise. <span class="arrow">&rarr;</span> <span class="stem slate">t…</span> <input class="quiz-input" type="text" autocomplete="off" spellcheck="false" data-a="tolerate" style="width:150px"></p></div>
+<ol class="quiz-explain-list"><li><span class="ex-n">1</span><span><strong>It is &check;</strong> No short forms in an essay: it&#x27;s → <u>it is</u>.</span></li><li><span class="ex-n">2</span><span><strong>do not &check;</strong> don&#x27;t → <u>do not</u>.</span></li><li><span class="ex-n">3</span><span><strong>cannot &check;</strong> can&#x27;t → <u>cannot</u>. Be careful: it is one word.</span></li><li><span class="ex-n">4</span><span><strong>will not &check;</strong> won&#x27;t → <u>will not</u>.</span></li><li><span class="ex-n">5</span><span><strong>should not &check;</strong> shouldn&#x27;t → <u>should not</u>.</span></li><li><span class="ex-n">6</span><span><strong>discovered &check;</strong> find out → <u>discover</u>. After <u>have</u> we need discover<u>ed</u>.</span></li><li><span class="ex-n">7</span><span><strong>eliminate &check;</strong> get rid of → <u>eliminate</u> (or <u>remove</u>).</span></li><li><span class="ex-n">8</span><span><strong>tolerate &check;</strong> put up with → <u>tolerate</u>.</span></li></ol>
+    <p class="quiz-msg" role="status"></p>
+    <div class="quiz-footer">
+      <button class="quiz-check-btn" type="button">Check my answers</button>
+      <span class="quiz-score"></span>
+      <button class="quiz-show-btn" type="button">Show answers &amp; explanations</button>
+      <button class="quiz-retry-btn" type="button">Start again</button>
+    </div>
+  </div>
+</section>
+<section class="sec slate">
+  <div class="sec-title"><span class="bar"></span><h2>13. Put the essay in order</h2><span class="sub">Essay structure</span></div>
+  <div class="quiz-panel open slate" id="q13">
+    <p class="quiz-instr">This essay is in the wrong order. Number the paragraphs from 1 to 5. Follow the order of the notes.</p>
+    <div class="es-task"><div class="es-lab">Essay question</div><p class="es-q">Every student should learn to cook at school. Do you agree?</p><div class="es-lab">Notes &middot; Write about</div><ol><li>health</li><li>being independent</li><li>&hellip;&hellip;&hellip;&hellip; <b>(your own idea)</b></li></ol></div>
+    <div class="es-order"><div class="es-para"><select class="quiz-input quiz-select" data-a="3"><option value="">choose</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select><p>In addition, cooking helps students to become more independent. Many of them will leave home to study or work, and they will have to prepare their own meals every day.</p></div><div class="es-para"><select class="quiz-input quiz-select" data-a="5"><option value="">choose</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select><p>In conclusion, although parents can teach their children to cook, I believe that every student should have cooking lessons at school, as they would be healthier, more independent and better prepared for adult life.</p></div><div class="es-para"><select class="quiz-input quiz-select" data-a="1"><option value="">choose</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select><p>Nowadays, many young people leave school without knowing how to prepare a simple meal. While some people believe that schools should teach cooking, others feel that this is the job of parents.</p></div><div class="es-para"><select class="quiz-input quiz-select" data-a="4"><option value="">choose</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select><p>Another point to consider is money. Eating out is expensive, whereas cooking at home costs much less. As a result, students who can cook would find it easier to save.</p></div><div class="es-para"><select class="quiz-input quiz-select" data-a="2"><option value="">choose</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select><p>In the first place, cooking lessons could improve students&#x27; health. If young people know how to cook fresh food, they are less likely to eat fast food. For instance, they could learn to make a quick and healthy dinner.</p></div></div>
+<ol class="one-col quiz-explain-list"><li><span class="ex-n">1</span><span><strong>3 · Note 2: being independent &check;</strong> <u>In addition</u> adds the second idea from the notes.</span></li><li><span class="ex-n">2</span><span><strong>5 · Conclusion &check;</strong> <u>In conclusion</u> + a clear opinion + a short reason. There are no new ideas.</span></li><li><span class="ex-n">3</span><span><strong>1 · Introduction &check;</strong> It introduces the topic and shows both sides (<u>While some people believe…, others feel…</u>). There is no opinion yet.</span></li><li><span class="ex-n">4</span><span><strong>4 · Note 3: your own idea &check;</strong> Money is not in the notes, so this is the writer&#x27;s <u>own idea</u>.</span></li><li><span class="ex-n">5</span><span><strong>2 · Note 1: health &check;</strong> <u>In the first place</u> opens the first idea. Then we have a reason and an example.</span></li></ol>
+    <p class="quiz-msg" role="status"></p>
+    <div class="quiz-footer">
+      <button class="quiz-check-btn" type="button">Check my answers</button>
+      <span class="quiz-score"></span>
+      <button class="quiz-show-btn" type="button">Show answers &amp; explanations</button>
+      <button class="quiz-retry-btn" type="button">Start again</button>
+    </div>
+  </div>
+</section>
+<section class="sec slate">
+  <div class="sec-title"><span class="bar"></span><h2>14. Linking words</h2><span class="sub">Essay structure</span></div>
+  <div class="quiz-panel open slate" id="q14">
+    <p class="quiz-instr">Choose the correct linking word.</p>
+    <div class="gap-list"><p class="gap-sentence"><b>1.</b> <select class="quiz-input quiz-select" data-a="Although"><option value="">choose</option><option value="However">However</option><option value="Although">Although</option><option value="Despite">Despite</option></select> living in a city is exciting, it can also be stressful.</p><p class="gap-sentence"><b>2.</b> Cities offer more jobs. <select class="quiz-input quiz-select" data-a="However"><option value="">choose</option><option value="However">However</option><option value="Although">Although</option><option value="While">While</option></select>, houses are very expensive.</p><p class="gap-sentence"><b>3.</b> <select class="quiz-input quiz-select" data-a="Despite"><option value="">choose</option><option value="Although">Although</option><option value="However">However</option><option value="Despite">Despite</option></select> the noise, many people love living in the centre.</p><p class="gap-sentence"><b>4.</b> Public transport is cheap. <select class="quiz-input quiz-select" data-a="In addition"><option value="">choose</option><option value="In addition">In addition</option><option value="On the other hand">On the other hand</option><option value="For instance">For instance</option></select>, it is better for the environment.</p><p class="gap-sentence"><b>5.</b> There is a lot to do in a city. <select class="quiz-input quiz-select" data-a="For instance"><option value="">choose</option><option value="Nevertheless">Nevertheless</option><option value="For instance">For instance</option><option value="In contrast">In contrast</option></select>, people can visit museums and parks.</p><p class="gap-sentence"><b>6.</b> Rents are high. <select class="quiz-input quiz-select" data-a="As a result"><option value="">choose</option><option value="In addition">In addition</option><option value="For instance">For instance</option><option value="As a result">As a result</option></select>, many young people live with their parents.</p><p class="gap-sentence"><b>7.</b> Some people prefer the city, <select class="quiz-input quiz-select" data-a="while"><option value="">choose</option><option value="despite">despite</option><option value="while">while</option><option value="however">however</option></select> others prefer a quiet village.</p><p class="gap-sentence"><b>8.</b> <select class="quiz-input quiz-select" data-a="In conclusion"><option value="">choose</option><option value="In the first place">In the first place</option><option value="For instance">For instance</option><option value="In conclusion">In conclusion</option></select>, I believe that the advantages of city life are greater than the disadvantages.</p></div>
+<ol class="quiz-explain-list"><li><span class="ex-n">1</span><span><strong>Although &check;</strong> <u>Although</u> + subject + verb joins two opposite ideas in one sentence.</span></li><li><span class="ex-n">2</span><span><strong>However &check;</strong> <u>However</u> starts a new sentence and has a comma after it.</span></li><li><span class="ex-n">3</span><span><strong>Despite &check;</strong> <u>Despite</u> + noun: <u>despite the noise</u>.</span></li><li><span class="ex-n">4</span><span><strong>In addition &check;</strong> Both ideas are positive, so we <u>add</u> the second one.</span></li><li><span class="ex-n">5</span><span><strong>For instance &check;</strong> Museums and parks are <u>examples</u> of things to do.</span></li><li><span class="ex-n">6</span><span><strong>As a result &check;</strong> High rents are the reason; living with your parents is the <u>result</u>.</span></li><li><span class="ex-n">7</span><span><strong>while &check;</strong> <u>While</u> compares two groups in one sentence. It is very useful in the introduction.</span></li><li><span class="ex-n">8</span><span><strong>In conclusion &check;</strong> <u>In conclusion</u> opens the last paragraph, where you give your opinion.</span></li></ol>
+    <p class="quiz-msg" role="status"></p>
+    <div class="quiz-footer">
+      <button class="quiz-check-btn" type="button">Check my answers</button>
+      <span class="quiz-score"></span>
+      <button class="quiz-show-btn" type="button">Show answers &amp; explanations</button>
+      <button class="quiz-retry-btn" type="button">Start again</button>
+    </div>
+  </div>
+</section>
+<section class="sec slate">
+  <div class="sec-title"><span class="bar"></span><h2>15. Write your own essay</h2><span class="sub">Writing &middot; Part 1 &middot; 140&ndash;190 words</span></div>
+  <div class="essay-panel" id="q15">
+    <p class="quiz-instr">Now use everything. Write one paragraph in each box.</p>
+    <div class="es-task"><div class="es-lab">Essay question</div><p class="es-q">Young people today spend too much time indoors. Do you agree?</p><div class="es-lab">Notes &middot; Write about</div><ol><li>health</li><li>friends</li><li>&hellip;&hellip;&hellip;&hellip; <b>(your own idea)</b></li></ol></div>
+      <div class="es-box"><label for="es1"><span class="es-num">1</span><span class="es-name">Introduction</span><span class="es-count"><b>0</b> words <i>(aim for 25&ndash;35)</i></span></label>
+        <p class="es-tip">Say the question in your own words. Show both sides. No opinion yet.</p><p class="es-start">Nowadays, …  &middot;  While some people think that …, others feel that …</p>
+        <textarea id="es1" rows="4" spellcheck="false" placeholder="Write paragraph 1 here"></textarea></div>
+      <div class="es-box"><label for="es2"><span class="es-num">2</span><span class="es-name">Note 1 · Health</span><span class="es-count"><b>0</b> words <i>(aim for 30&ndash;40)</i></span></label>
+        <p class="es-tip">One idea + a reason or an example.</p><p class="es-start">In the first place, …  &middot;  For instance, …</p>
+        <textarea id="es2" rows="4" spellcheck="false" placeholder="Write paragraph 2 here"></textarea></div>
+      <div class="es-box"><label for="es3"><span class="es-num">3</span><span class="es-name">Note 2 · Friends</span><span class="es-count"><b>0</b> words <i>(aim for 30&ndash;40)</i></span></label>
+        <p class="es-tip">One idea + a reason or an example.</p><p class="es-start">In addition, …  &middot;  As a result, …</p>
+        <textarea id="es3" rows="4" spellcheck="false" placeholder="Write paragraph 3 here"></textarea></div>
+      <div class="es-box"><label for="es4"><span class="es-num">4</span><span class="es-name">Note 3 · Your own idea</span><span class="es-count"><b>0</b> words <i>(aim for 30&ndash;40)</i></span></label>
+        <p class="es-tip">A new idea that is not in the notes + a reason or an example.</p><p class="es-start">Another point to consider is …</p>
+        <textarea id="es4" rows="4" spellcheck="false" placeholder="Write paragraph 4 here"></textarea></div>
+      <div class="es-box"><label for="es5"><span class="es-num">5</span><span class="es-name">Conclusion</span><span class="es-count"><b>0</b> words <i>(aim for 25&ndash;35)</i></span></label>
+        <p class="es-tip">Give your opinion and a short reason. No new ideas.</p><p class="es-start">In conclusion, although …, I believe that …</p>
+        <textarea id="es5" rows="4" spellcheck="false" placeholder="Write paragraph 5 here"></textarea></div>
+    <div class="es-total" id="es-total"><b>0</b> words <span>Write 140&ndash;190 words</span></div>
+    <div class="es-selfcheck"><div class="es-lab">Before you finish, tick what you have done</div>
+      <label><input type="checkbox"> I wrote about the two notes and my own idea.</label>
+      <label><input type="checkbox"> I have five clear paragraphs.</label>
+      <label><input type="checkbox"> I used at least four different linking words.</label>
+      <label><input type="checkbox"> There are no short forms (don&#x27;t, it&#x27;s) and no informal words.</label>
+      <label><input type="checkbox"> My opinion is clear in the conclusion.</label>
+    </div>
+    <div class="es-result" id="es-result" role="status"></div>
+    <div class="quiz-footer">
+      <button class="es-btn main" id="es-check" type="button">Check my essay</button>
+      <button class="es-btn" id="es-copy" type="button">Copy my essay</button>
+      <button class="es-btn" id="es-show" type="button">Show a model essay</button>
+    </div>
+    <p class="es-note"><b>Remember:</b> this check only looks at length, short forms and some informal words. Copy your essay and give it to your teacher to correct it.</p>
+    <div class="es-model" id="es-model" hidden><div class="es-lab">Model essay &middot; 164 words</div>
+      <p><span>Introduction</span>Nowadays, many teenagers spend most of their free time at home. While some people think that this is a serious problem, others feel that it is a normal part of modern life.</p>
+      <p><span>Note 1 &middot; Health</span>In the first place, staying indoors can have a negative effect on health. Young people who sit in front of a screen for hours do not get enough exercise. As a result, they may feel tired and sleep badly.</p>
+      <p><span>Note 2 &middot; Friends</span>In addition, it is important to spend time with friends. Although teenagers can chat online, meeting in person helps them to build stronger friendships. For instance, playing a team sport teaches them to work together.</p>
+      <p><span>Note 3 &middot; Your own idea</span>Another point to consider is nature. People who rarely visit parks or the countryside may not understand why it is necessary to protect the environment.</p>
+      <p><span>Conclusion</span>In conclusion, although there are enjoyable activities to do at home, I believe that young people spend too much time indoors. They would be healthier and happier if they went out more often.</p>
+    </div>
+  </div>
+</section>
+
 <footer>
   B2 First Prep &mdash; Mock Test 1 Vocabulary Review
   <span class="credit">Site by Alina Iuga</span>
@@ -534,6 +712,67 @@
       panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
+  (function () {
+    var KEY = 'fce-mock1-essay';
+    var areas = [].slice.call(document.querySelectorAll('#q15 textarea'));
+    var total = document.getElementById('es-total'), result = document.getElementById('es-result'), model = document.getElementById('es-model');
+    var FULL = 140, MAX = 190;
+    function words(t) { var m = t.trim().match(/\S*[A-Za-z0-9]\S*/g); return m ? m.length : 0; }
+    function text() { return areas.map(function (a) { return a.value.trim(); }).filter(Boolean).join('\n\n'); }
+    function find(re, t) {
+      var seen = {};
+      return (t.match(re) || []).map(function (x) { return x.toLowerCase(); }).filter(function (x) { return seen[x] ? false : (seen[x] = true); });
+    }
+    function line(t, good) { var p = document.createElement('p'); p.textContent = t; if (good) p.className = 'good'; result.appendChild(p); }
+    function count() {
+      var n = 0;
+      areas.forEach(function (a) { var w = words(a.value); n += w; a.parentNode.querySelector('.es-count b').textContent = w; });
+      total.querySelector('b').textContent = n;
+      total.classList.toggle('good', n >= FULL && n <= MAX);
+      total.querySelector('span').textContent = n < FULL ? 'Write 140\u2013190 words' : n > MAX ? 'A little too long: aim for 190 or fewer' : 'Good length';
+      return n;
+    }
+    function ready() {
+      var empty = areas.filter(function (a) { return !a.value.trim(); });
+      areas.forEach(function (a) { a.classList.toggle('is-empty', !a.value.trim()); });
+      result.innerHTML = '';
+      if (empty.length) { line('Write all five paragraphs first: ' + empty.length + (empty.length === 1 ? ' box is' : ' boxes are') + ' still empty.'); return false; }
+      return true;
+    }
+    try { var saved = JSON.parse(localStorage.getItem(KEY) || '[]'); areas.forEach(function (a, i) { if (typeof saved[i] === 'string') a.value = saved[i]; }); } catch (e) {}
+    areas.forEach(function (a) {
+      a.addEventListener('input', function () {
+        a.classList.remove('is-empty'); count();
+        try { localStorage.setItem(KEY, JSON.stringify(areas.map(function (x) { return x.value; }))); } catch (e) {}
+      });
+    });
+    document.getElementById('es-check').addEventListener('click', function () {
+      if (!ready()) return;
+      var n = count(), t = text().replace(/[\u2018\u2019]/g, "'");
+      var shorts = find(/\b[a-z]+n't\b|\b[a-z]+'(?:re|ve|ll|m|d)\b|\b(?:it|that|there|here|what|who|he|she|let)'s\b/gi, t);
+      var informal = find(/\b(?:kids?|stuff|loads of|tons of|a lot of|lots of|really|reckon|gonna|wanna|guys|cool|ok|okay|totally|get rid of|find out|found out|put up with)\b/gi, t);
+      if (n < FULL) line('Your essay has ' + n + ' words. You need at least 140, so add a reason or an example.');
+      else if (n > MAX) line('Your essay has ' + n + ' words. Try to cut it to 190 or fewer.');
+      else line('Good length: ' + n + ' words.', true);
+      if (shorts.length) line('Write the full form of: ' + shorts.join(', ')); else line('No short forms found.', true);
+      if (informal.length) line('Can you find a more formal word for: ' + informal.join(', ') + '?'); else line('No common informal words found.', true);
+    });
+    document.getElementById('es-show').addEventListener('click', function () {
+      if (!ready()) return;
+      if (count() < FULL) { line('Try first: write at least 140 words, then you can see the model essay.'); return; }
+      model.hidden = false;
+      model.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    document.getElementById('es-copy').addEventListener('click', function () {
+      var btn = this, t = text();
+      result.innerHTML = '';
+      if (!t) { line('Your essay is still empty.'); return; }
+      function done() { btn.textContent = 'Copied \u2713'; setTimeout(function () { btn.textContent = 'Copy my essay'; }, 2000); }
+      function fail() { line('It was not possible to copy. Select the text in each box and copy it.'); }
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, fail); else fail();
+    });
+    count();
+  })();
 </script>
 </body>
 </html>
